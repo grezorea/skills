@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "patient_ref": "sample-patient_ref",
+      "treatment": "sample-treatment",
+      "appointment_at": "2026-12-23",
+      "confirmed": "sample-confirmed",
+      "no_show_rate": 10,
+      "chair_utilisation": 10,
+      "recall_due": 10,
+      "notes": "patient appointment review 3 items, watch unconfirmed booking"
+    },
+    {
+      "patient_ref": "sample-2",
+      "treatment": "sample-treatment",
+      "appointment_at": "2026-12-23",
+      "confirmed": "sample-confirmed",
+      "no_show_rate": 10,
+      "chair_utilisation": 10,
+      "recall_due": 10,
+      "notes": "patient appointment review 3 items, watch unconfirmed booking"
+    }
+  ],
+  "compare_records": [
+    {
+      "patient_ref": "sample-patient_ref",
+      "treatment": "sample-treatment",
+      "appointment_at": "2026-12-23",
+      "confirmed": "sample-confirmed",
+      "no_show_rate": 10,
+      "chair_utilisation": 10,
+      "recall_due": 10,
+      "notes": "patient appointment review 3 items, watch unconfirmed booking"
+    }
+  ]
+}

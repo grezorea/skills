@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "client": "sample-client",
+      "scope": "sample-scope",
+      "deadline": "sample-deadline",
+      "owner": "sample-owner",
+      "utilisation": 10,
+      "margin": 10,
+      "overdue_tasks": 10,
+      "notes": "client project review 3 items, watch scope creep"
+    },
+    {
+      "client": "sample-2",
+      "scope": "sample-scope",
+      "deadline": "sample-deadline",
+      "owner": "sample-owner",
+      "utilisation": 10,
+      "margin": 10,
+      "overdue_tasks": 10,
+      "notes": "client project review 3 items, watch scope creep"
+    }
+  ],
+  "compare_records": [
+    {
+      "client": "sample-client",
+      "scope": "sample-scope",
+      "deadline": "sample-deadline",
+      "owner": "sample-owner",
+      "utilisation": 10,
+      "margin": 10,
+      "overdue_tasks": 10,
+      "notes": "client project review 3 items, watch scope creep"
+    }
+  ]
+}

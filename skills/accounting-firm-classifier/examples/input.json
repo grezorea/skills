@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "client": "sample-client",
+      "period": "sample-period",
+      "documents_received": "sample-documents_received",
+      "documents_missing": "sample-documents_missing",
+      "close_days": 10,
+      "missing_docs": 10,
+      "review_hours": 10,
+      "notes": "client engagement review 3 items, watch late filing"
+    },
+    {
+      "client": "sample-2",
+      "period": "sample-period",
+      "documents_received": "sample-documents_received",
+      "documents_missing": "sample-documents_missing",
+      "close_days": 10,
+      "missing_docs": 10,
+      "review_hours": 10,
+      "notes": "client engagement review 3 items, watch late filing"
+    }
+  ],
+  "compare_records": [
+    {
+      "client": "sample-client",
+      "period": "sample-period",
+      "documents_received": "sample-documents_received",
+      "documents_missing": "sample-documents_missing",
+      "close_days": 10,
+      "missing_docs": 10,
+      "review_hours": 10,
+      "notes": "client engagement review 3 items, watch late filing"
+    }
+  ]
+}

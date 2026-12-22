@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "order_id": "sample-order_id",
+      "channel": "sample-channel",
+      "status": "sample-status",
+      "value": "sample-value",
+      "conversion_rate": 10,
+      "refund_rate": 10,
+      "dispatch_hours": 10,
+      "notes": "order review 3 items, watch stock mismatch"
+    },
+    {
+      "order_id": "sample-2",
+      "channel": "sample-channel",
+      "status": "sample-status",
+      "value": "sample-value",
+      "conversion_rate": 10,
+      "refund_rate": 10,
+      "dispatch_hours": 10,
+      "notes": "order review 3 items, watch stock mismatch"
+    }
+  ],
+  "compare_records": [
+    {
+      "order_id": "sample-order_id",
+      "channel": "sample-channel",
+      "status": "sample-status",
+      "value": "sample-value",
+      "conversion_rate": 10,
+      "refund_rate": 10,
+      "dispatch_hours": 10,
+      "notes": "order review 3 items, watch stock mismatch"
+    }
+  ]
+}

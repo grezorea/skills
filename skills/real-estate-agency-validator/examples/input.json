@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "listing_id": "sample-listing_id",
+      "area": "sample-area",
+      "price": "sample-price",
+      "status": "sample-status",
+      "days_on_market": 10,
+      "viewings": 10,
+      "offers": 10,
+      "notes": "property listing review 3 items, watch stale listing"
+    },
+    {
+      "listing_id": "sample-2",
+      "area": "sample-area",
+      "price": "sample-price",
+      "status": "sample-status",
+      "days_on_market": 10,
+      "viewings": 10,
+      "offers": 10,
+      "notes": "property listing review 3 items, watch stale listing"
+    }
+  ],
+  "compare_records": [
+    {
+      "listing_id": "sample-listing_id",
+      "area": "sample-area",
+      "price": "sample-price",
+      "status": "sample-status",
+      "days_on_market": 10,
+      "viewings": 10,
+      "offers": 10,
+      "notes": "property listing review 3 items, watch stale listing"
+    }
+  ]
+}
