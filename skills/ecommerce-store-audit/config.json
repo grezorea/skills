@@ -1,0 +1,32 @@
+{
+  "skill": "ecommerce-store-audit",
+  "domain": "e-commerce store",
+  "algorithm": "audit",
+  "thresholds": {
+    "dispatch_hours_watch": 24,
+    "dispatch_hours_breach": 48,
+    "refund_rate_watch": 0.05,
+    "refund_rate_breach": 0.1,
+    "conversion_rate_floor": 0.005
+  },
+  "weights": {
+    "completeness": 40,
+    "metrics": 35,
+    "risk": 25
+  },
+  "required": [
+    "order_id",
+    "channel",
+    "status",
+    "value"
+  ],
+  "metrics": [
+    "conversion_rate",
+    "refund_rate",
+    "dispatch_hours"
+  ],
+  "risks": [
+    "stock mismatch",
+    "address error"
+  ]
+}

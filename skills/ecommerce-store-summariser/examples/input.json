@@ -1,36 +1,54 @@
 {
   "records": [
     {
-      "order_id": "sample-order_id",
-      "channel": "sample-channel",
-      "status": "sample-status",
-      "value": "sample-value",
-      "conversion_rate": 10,
-      "refund_rate": 10,
+      "order_id": "ORD-1001",
+      "channel": "shopify",
+      "status": "dispatched",
+      "value": 4999,
+      "conversion_rate": 0.032,
+      "refund_rate": 0.02,
       "dispatch_hours": 10,
-      "notes": "order review 3 items, watch stock mismatch"
+      "notes": "2 units, paid Rs 4,999 on 2026-12-20"
     },
     {
-      "order_id": "sample-2",
-      "channel": "sample-channel",
-      "status": "sample-status",
-      "value": "sample-value",
-      "conversion_rate": 10,
-      "refund_rate": 10,
-      "dispatch_hours": 10,
-      "notes": "order review 3 items, watch stock mismatch"
+      "order_id": "ORD-1002",
+      "channel": "daraz",
+      "status": "packed",
+      "value": 1250,
+      "conversion_rate": 0.011,
+      "refund_rate": 0.13,
+      "dispatch_hours": 61,
+      "notes": "stock mismatch, address error reported"
+    },
+    {
+      "order_id": "ORD-1003",
+      "channel": "shopify",
+      "status": "delivered",
+      "value": 8999,
+      "conversion_rate": 0.041,
+      "refund_rate": 0.01,
+      "dispatch_hours": 20,
+      "notes": "delivered, 1 unit"
     }
   ],
   "compare_records": [
     {
-      "order_id": "sample-order_id",
-      "channel": "sample-channel",
-      "status": "sample-status",
-      "value": "sample-value",
-      "conversion_rate": 10,
-      "refund_rate": 10,
-      "dispatch_hours": 10,
-      "notes": "order review 3 items, watch stock mismatch"
+      "order_id": "ORD-1001",
+      "channel": "shopify",
+      "status": "paid",
+      "value": 4999,
+      "conversion_rate": 0.032,
+      "refund_rate": 0.02,
+      "dispatch_hours": 10
+    },
+    {
+      "order_id": "ORD-1004",
+      "channel": "instagram",
+      "status": "pending",
+      "value": 750,
+      "conversion_rate": 0.008,
+      "refund_rate": 0.0,
+      "dispatch_hours": 2
     }
   ]
 }

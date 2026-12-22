@@ -1,0 +1,32 @@
+{
+  "skill": "ecommerce-store-calculator",
+  "domain": "e-commerce store",
+  "algorithm": "calculate",
+  "thresholds": {
+    "dispatch_hours_watch": 24,
+    "dispatch_hours_breach": 48,
+    "refund_rate_watch": 0.05,
+    "refund_rate_breach": 0.1,
+    "conversion_rate_floor": 0.005
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "order_id",
+    "channel",
+    "status",
+    "value"
+  ],
+  "metrics": [
+    "conversion_rate",
+    "refund_rate",
+    "dispatch_hours"
+  ],
+  "risks": [
+    "stock mismatch",
+    "address error"
+  ]
+}

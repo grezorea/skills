@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "order_id": "ORD-EDGE",
+      "channel": "",
+      "status": "shipped-ish",
+      "value": 0,
+      "conversion_rate": "high",
+      "refund_rate": 25,
+      "dispatch_hours": -3,
+      "notes": "unknown status exported"
+    },
+    {
+      "channel": "shopify",
+      "status": "cancelled",
+      "value": 3000,
+      "conversion_rate": 0.002,
+      "refund_rate": 0.06,
+      "dispatch_hours": 30
+    },
+    "not-an-object",
+    {
+      "order_id": "ORD-1001",
+      "channel": "shopify",
+      "status": "dispatched",
+      "value": 4999,
+      "conversion_rate": 0.032,
+      "refund_rate": 0.02,
+      "dispatch_hours": 10
+    },
+    {
+      "order_id": "ORD-1001",
+      "channel": "shopify",
+      "status": "dispatched",
+      "value": 4999,
+      "conversion_rate": 0.032,
+      "refund_rate": 0.02,
+      "dispatch_hours": 10
+    }
+  ],
+  "compare_records": []
+}

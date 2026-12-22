@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "client": "edge-missing-period",
+      "documents_received": "many",
+      "documents_missing": [],
+      "close_days": "soon",
+      "missing_docs": -1,
+      "review_hours": null,
+      "notes": "no period exported"
+    },
+    {
+      "period": "Nov 2026",
+      "documents_received": 5,
+      "documents_missing": 5,
+      "close_days": 30,
+      "missing_docs": 9,
+      "review_hours": 25
+    },
+    "not-an-object",
+    {
+      "client": "acme-traders",
+      "period": "2026-11",
+      "documents_received": 42,
+      "documents_missing": 2,
+      "close_days": 6,
+      "missing_docs": 2,
+      "review_hours": 3.5
+    },
+    {
+      "client": "acme-traders",
+      "period": "2026-11",
+      "documents_received": 42,
+      "documents_missing": 2,
+      "close_days": 6,
+      "missing_docs": 2,
+      "review_hours": 3.5
+    }
+  ],
+  "compare_records": []
+}

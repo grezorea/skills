@@ -1,0 +1,32 @@
+{
+  "skill": "accounting-firm-calculator",
+  "domain": "accounting firm",
+  "algorithm": "calculate",
+  "thresholds": {
+    "close_days_watch": 10,
+    "close_days_breach": 15,
+    "review_hours_min": 0.5,
+    "review_hours_overload": 20,
+    "doc_completeness_min": 0.8
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "client",
+    "period",
+    "documents_received",
+    "documents_missing"
+  ],
+  "metrics": [
+    "close_days",
+    "missing_docs",
+    "review_hours"
+  ],
+  "risks": [
+    "late filing",
+    "unreconciled balance"
+  ]
+}

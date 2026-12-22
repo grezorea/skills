@@ -1,36 +1,55 @@
 {
   "records": [
     {
-      "client": "sample-client",
-      "period": "sample-period",
-      "documents_received": "sample-documents_received",
-      "documents_missing": "sample-documents_missing",
-      "close_days": 10,
-      "missing_docs": 10,
-      "review_hours": 10,
-      "notes": "client engagement review 3 items, watch late filing"
+      "client": "acme-traders",
+      "period": "2026-11",
+      "documents_received": 42,
+      "documents_missing": 2,
+      "close_days": 6,
+      "missing_docs": 2,
+      "review_hours": 3.5,
+      "owner": "senior-accountant",
+      "notes": "bank statements received, 2 invoices pending, review 2026-12-05"
     },
     {
-      "client": "sample-2",
-      "period": "sample-period",
-      "documents_received": "sample-documents_received",
-      "documents_missing": "sample-documents_missing",
-      "close_days": 10,
-      "missing_docs": 10,
-      "review_hours": 10,
-      "notes": "client engagement review 3 items, watch late filing"
+      "client": "beta-retail",
+      "period": "2026-11",
+      "documents_received": 18,
+      "documents_missing": 14,
+      "close_days": 17,
+      "missing_docs": 14,
+      "review_hours": 0,
+      "notes": "watch late filing, unreconciled balance Rs 125,000"
+    },
+    {
+      "client": "gamma-foods",
+      "period": "2026-10",
+      "documents_received": 30,
+      "documents_missing": 0,
+      "close_days": 4,
+      "missing_docs": 0,
+      "review_hours": 2,
+      "notes": "clean close, 30 documents filed"
     }
   ],
   "compare_records": [
     {
-      "client": "sample-client",
-      "period": "sample-period",
-      "documents_received": "sample-documents_received",
-      "documents_missing": "sample-documents_missing",
-      "close_days": 10,
-      "missing_docs": 10,
-      "review_hours": 10,
-      "notes": "client engagement review 3 items, watch late filing"
+      "client": "acme-traders",
+      "period": "2026-11",
+      "documents_received": 40,
+      "documents_missing": 4,
+      "close_days": 6,
+      "missing_docs": 4,
+      "review_hours": 3.5
+    },
+    {
+      "client": "delta-clinic",
+      "period": "2026-11",
+      "documents_received": 12,
+      "documents_missing": 1,
+      "close_days": 8,
+      "missing_docs": 1,
+      "review_hours": 1.5
     }
   ]
 }
