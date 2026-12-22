@@ -1,0 +1,67 @@
+# Grezorea Skills — Official
+
+Advanced AI agent skills by **Grezorea** — not text-only prompts. Every
+skill ships with working code (Python, standard library first), references,
+examples and tests, so an AI agent can actually do the work, not just talk
+about it. Built with a human touch: clear workflows, honest guardrails, and
+output a person can review and trust.
+
+## What this category is for
+
+Grezorea-authored, Grezorea-reviewed official skills for real business roles: SEO/AEO/GEO, marketing, sales/CRM, operations, data, e-commerce, support, documents, finance/admin and HR/people. This is the flagship, highest-trust collection — every skill here is written or fully reworked by Grezorea, ships with working code, references, examples and offline tests, and carries the Grezorea non-commercial licence.
+
+**Who it is for:** Businesses and AI-agent builders who want a skill they can trust in production work without auditing a stranger's code first.
+
+Official skills are never copied wholesale from third parties. If an official skill was inspired by public work, that inspiration is credited in the skill's README and the implementation is Grezorea's own.
+
+## Skills index
+
+| Skill | What it is for | Code | Provenance | Licence |
+|---|---|---|---|---|
+| [seo-aeo-geo-audit](skills/seo-aeo-geo-audit/) | Audit a website/page for SEO, AEO (answer engines) and GEO (generative engines) with explainable 0–100 scores | `scripts/audit.py` | Grezorea | Grezorea non-commercial |
+| [keyword-research](skills/keyword-research/) | Expand seed keywords into intent-labelled clusters with target-page suggestions; never invents search volume | `scripts/keywords.py` | Grezorea | Grezorea non-commercial |
+| [lead-qualification](skills/lead-qualification/) | Score and rank B2B leads from CSV (fit, decision-maker, inbox quality), dedupe, respect opt-outs; never guesses emails, never sends | `scripts/qualify.py` | Grezorea | Grezorea non-commercial |
+| [invoice-generator](skills/invoice-generator/) | Generate clean invoice/quotation documents from JSON with number management and proper file naming | `scripts/invoice.py` | Grezorea | Grezorea non-commercial |
+| [product-data-scraper](skills/product-data-scraper/) | Extract structured product data (title, price, availability) respecting robots.txt; blank fields stay blank, never invented | `scripts/scrape.py` | Grezorea | Grezorea non-commercial |
+
+More skills are added continuously, quality gate first
+(see [CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## How to use in an AI agent
+
+1. Copy a skill folder into your agent's skills directory (Claude Skills
+   compatible layout: `SKILL.md` + `scripts/` + `references/`). The same
+   layout works with other agents that read a `SKILL.md` instruction file.
+2. The agent reads the `SKILL.md` frontmatter to decide when the skill
+   applies, then follows the workflow and runs the bundled scripts.
+3. Or run any script directly:
+   `python3 skills/<name>/scripts/<tool>.py --help`
+4. Before first use, read the skill's guardrails and licence/provenance
+   line. Skills that touch other people stop for your approval first —
+   that pause is part of the skill, not a bug.
+
+## Licence
+
+Grezorea-authored skills: **non-commercial use and distribution only** —
+use them in AI agents and distribute them free with attribution to
+Grezorea; do **not sell** them in any form. Imported/community skills keep
+their **original licence and attribution**, which always govern that skill.
+See [LICENSE.md](LICENSE.md) — read it before redistributing anything.
+
+## The Grezorea skills family
+
+| Repository | Category |
+|---|---|
+| [grezorea/skills](https://github.com/grezorea/skills) | Official — Grezorea-authored business-role skills |
+| [grezorea/skills-community](https://github.com/grezorea/skills-community) | Community — contributed/curated, original licence + attribution kept |
+| [grezorea/skills-developers](https://github.com/grezorea/skills-developers) | Developers — coding, testing, DevOps, API workflows |
+| [grezorea/skills-apps](https://github.com/grezorea/skills-apps) | Apps — platform-use skills, one app + one job |
+| [grezorea/skills-interactions](https://github.com/grezorea/skills-interactions) | Interactions — browser/screen, handoff, approval, multi-agent |
+
+## About Grezorea
+
+Grezorea implements AI across an organisation's systems and workflows so
+work moves at the speed of thought — efficiently and at low cost.
+https://grezorea.com · hello@grezorea.com
+
+Skill by Grezorea — https://grezorea.com

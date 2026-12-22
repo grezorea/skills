@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ignored Title - Example Shop</title>
+<meta property="og:title" content="OG Title Should Not Win">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebPage", "name": "Product page"},
+    {
+      "@type": "Product",
+      "name": "Trail Runner Shoes",
+      "description": "Lightweight &lt;b&gt;trail&lt;/b&gt; shoes for rough paths.",
+      "sku": "TRS-001",
+      "brand": {"@type": "Brand", "name": "Example Brand"},
+      "image": ["/images/shoes-1.jpg", "https://cdn.example.com/shoes-2.jpg"],
+      "offers": {
+        "@type": "Offer",
+        "price": "129.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<h1>Trail Runner Shoes</h1>
+<img src="/images/shoes-1.jpg" alt="duplicate of JSON-LD image">
+<img src="data:image/gif;base64,R0lGOD" alt="tracking pixel, must be skipped">
+</body>
+</html>
