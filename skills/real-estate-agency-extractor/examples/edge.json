@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "listing_id": "LST-EDGE",
+      "area": "",
+      "price": "call for price",
+      "status": "live-ish",
+      "days_on_market": "ages",
+      "viewings": -2,
+      "offers": null,
+      "notes": "unknown status exported"
+    },
+    {
+      "area": "Johar Town",
+      "price": 15000000,
+      "status": "sold",
+      "days_on_market": 200,
+      "viewings": 20,
+      "offers": 0
+    },
+    "not-an-object",
+    {
+      "listing_id": "LST-2001",
+      "area": "DHA Phase 6",
+      "price": 45000000,
+      "status": "active",
+      "days_on_market": 21,
+      "viewings": 9,
+      "offers": 2
+    },
+    {
+      "listing_id": "LST-2001",
+      "area": "DHA Phase 6",
+      "price": 45000000,
+      "status": "active",
+      "days_on_market": 21,
+      "viewings": 9,
+      "offers": 2
+    }
+  ],
+  "compare_records": []
+}

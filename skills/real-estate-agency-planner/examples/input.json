@@ -1,36 +1,54 @@
 {
   "records": [
     {
-      "listing_id": "sample-listing_id",
-      "area": "sample-area",
-      "price": "sample-price",
-      "status": "sample-status",
-      "days_on_market": 10,
-      "viewings": 10,
-      "offers": 10,
-      "notes": "property listing review 3 items, watch stale listing"
+      "listing_id": "LST-2001",
+      "area": "DHA Phase 6",
+      "price": 45000000,
+      "status": "active",
+      "days_on_market": 21,
+      "viewings": 9,
+      "offers": 2,
+      "notes": "3 bed, viewing feedback positive, offer Rs 43,000,000 received"
     },
     {
-      "listing_id": "sample-2",
-      "area": "sample-area",
-      "price": "sample-price",
-      "status": "sample-status",
-      "days_on_market": 10,
-      "viewings": 10,
-      "offers": 10,
-      "notes": "property listing review 3 items, watch stale listing"
+      "listing_id": "LST-2002",
+      "area": "Gulberg",
+      "price": 0,
+      "status": "active",
+      "days_on_market": 140,
+      "viewings": 34,
+      "offers": 0,
+      "notes": "stale listing, price mismatch suspected"
+    },
+    {
+      "listing_id": "LST-2003",
+      "area": "Bahria Town",
+      "price": 28500000,
+      "status": "under-offer",
+      "days_on_market": 48,
+      "viewings": 12,
+      "offers": 1,
+      "notes": "offer accepted subject to paperwork"
     }
   ],
   "compare_records": [
     {
-      "listing_id": "sample-listing_id",
-      "area": "sample-area",
-      "price": "sample-price",
-      "status": "sample-status",
-      "days_on_market": 10,
-      "viewings": 10,
-      "offers": 10,
-      "notes": "property listing review 3 items, watch stale listing"
+      "listing_id": "LST-2001",
+      "area": "DHA Phase 6",
+      "price": 47000000,
+      "status": "active",
+      "days_on_market": 14,
+      "viewings": 6,
+      "offers": 1
+    },
+    {
+      "listing_id": "LST-2004",
+      "area": "Model Town",
+      "price": 19000000,
+      "status": "active",
+      "days_on_market": 5,
+      "viewings": 3,
+      "offers": 0
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "skill": "real-estate-agency-planner",
+  "domain": "real-estate agency",
+  "algorithm": "plan",
+  "thresholds": {
+    "days_on_market_watch": 60,
+    "days_on_market_breach": 90,
+    "viewings_without_offer_watch": 15,
+    "viewings_without_offer_breach": 30
+  },
+  "weights": {
+    "completeness": 30,
+    "metrics": 30,
+    "risk": 40
+  },
+  "required": [
+    "listing_id",
+    "area",
+    "price",
+    "status"
+  ],
+  "metrics": [
+    "days_on_market",
+    "viewings",
+    "offers"
+  ],
+  "risks": [
+    "stale listing",
+    "price mismatch"
+  ]
+}
