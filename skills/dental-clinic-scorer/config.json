@@ -1,0 +1,33 @@
+{
+  "skill": "dental-clinic-scorer",
+  "domain": "dental clinic",
+  "algorithm": "score",
+  "thresholds": {
+    "no_show_watch": 0.1,
+    "no_show_breach": 0.2,
+    "chair_utilisation_floor": 0.5,
+    "chair_utilisation_ceiling": 0.95,
+    "recall_due_watch_days": 90,
+    "recall_due_breach_days": 180
+  },
+  "weights": {
+    "completeness": 45,
+    "metrics": 40,
+    "risk": 15
+  },
+  "required": [
+    "patient_ref",
+    "treatment",
+    "appointment_at",
+    "confirmed"
+  ],
+  "metrics": [
+    "no_show_rate",
+    "chair_utilisation",
+    "recall_due"
+  ],
+  "risks": [
+    "unconfirmed booking",
+    "missing consent"
+  ]
+}

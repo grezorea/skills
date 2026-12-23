@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "patient_ref": "PAT-EDGE",
+      "treatment": "laser-thing",
+      "appointment_at": "next Tuesday",
+      "confirmed": "maybe",
+      "no_show_rate": "high",
+      "chair_utilisation": 140,
+      "recall_due": -5,
+      "notes": "unknown treatment exported"
+    },
+    {
+      "treatment": "implant",
+      "appointment_at": "2026-12-26T10:00",
+      "confirmed": true,
+      "no_show_rate": 0.12,
+      "chair_utilisation": 0.4,
+      "recall_due": 120
+    },
+    "not-an-object",
+    {
+      "patient_ref": "PAT-1001",
+      "treatment": "cleaning",
+      "appointment_at": "2026-12-24T10:00",
+      "confirmed": true,
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.78,
+      "recall_due": 12
+    },
+    {
+      "patient_ref": "PAT-1001",
+      "treatment": "cleaning",
+      "appointment_at": "2026-12-24T10:00",
+      "confirmed": true,
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.78,
+      "recall_due": 12
+    }
+  ],
+  "compare_records": []
+}

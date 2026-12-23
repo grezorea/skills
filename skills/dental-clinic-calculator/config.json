@@ -1,0 +1,33 @@
+{
+  "skill": "dental-clinic-calculator",
+  "domain": "dental clinic",
+  "algorithm": "calculate",
+  "thresholds": {
+    "no_show_watch": 0.1,
+    "no_show_breach": 0.2,
+    "chair_utilisation_floor": 0.5,
+    "chair_utilisation_ceiling": 0.95,
+    "recall_due_watch_days": 90,
+    "recall_due_breach_days": 180
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "patient_ref",
+    "treatment",
+    "appointment_at",
+    "confirmed"
+  ],
+  "metrics": [
+    "no_show_rate",
+    "chair_utilisation",
+    "recall_due"
+  ],
+  "risks": [
+    "unconfirmed booking",
+    "missing consent"
+  ]
+}

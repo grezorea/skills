@@ -1,36 +1,55 @@
 {
   "records": [
     {
-      "patient_ref": "sample-patient_ref",
-      "treatment": "sample-treatment",
-      "appointment_at": "2026-12-23",
-      "confirmed": "sample-confirmed",
-      "no_show_rate": 10,
-      "chair_utilisation": 10,
-      "recall_due": 10,
-      "notes": "patient appointment review 3 items, watch unconfirmed booking"
+      "patient_ref": "PAT-1001",
+      "treatment": "cleaning",
+      "appointment_at": "2026-12-24T10:00",
+      "confirmed": true,
+      "consent": "recorded",
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.78,
+      "recall_due": 12,
+      "notes": "confirmed by message, 1 unit scaling"
     },
     {
-      "patient_ref": "sample-2",
-      "treatment": "sample-treatment",
-      "appointment_at": "2026-12-23",
-      "confirmed": "sample-confirmed",
-      "no_show_rate": 10,
-      "chair_utilisation": 10,
-      "recall_due": 10,
-      "notes": "patient appointment review 3 items, watch unconfirmed booking"
+      "patient_ref": "PAT-1002",
+      "treatment": "extraction",
+      "appointment_at": "2026-12-24T11:30",
+      "confirmed": false,
+      "no_show_rate": 0.24,
+      "chair_utilisation": 0.97,
+      "recall_due": 210,
+      "notes": "unconfirmed booking, missing consent, fee Rs 8,500 quoted"
+    },
+    {
+      "patient_ref": "PAT-1003",
+      "treatment": "checkup",
+      "appointment_at": "2026-12-24T12:15",
+      "confirmed": "yes",
+      "no_show_rate": 0.08,
+      "chair_utilisation": 0.66,
+      "recall_due": 45,
+      "notes": "routine recall, 6 months since last visit"
     }
   ],
   "compare_records": [
     {
-      "patient_ref": "sample-patient_ref",
-      "treatment": "sample-treatment",
-      "appointment_at": "2026-12-23",
-      "confirmed": "sample-confirmed",
-      "no_show_rate": 10,
-      "chair_utilisation": 10,
-      "recall_due": 10,
-      "notes": "patient appointment review 3 items, watch unconfirmed booking"
+      "patient_ref": "PAT-1001",
+      "treatment": "cleaning",
+      "appointment_at": "2026-12-24T10:00",
+      "confirmed": false,
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.78,
+      "recall_due": 12
+    },
+    {
+      "patient_ref": "PAT-1004",
+      "treatment": "filling",
+      "appointment_at": "2026-12-25T09:00",
+      "confirmed": true,
+      "no_show_rate": 0.05,
+      "chair_utilisation": 0.7,
+      "recall_due": 0
     }
   ]
 }
