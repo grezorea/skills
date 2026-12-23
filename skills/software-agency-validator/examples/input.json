@@ -1,36 +1,54 @@
 {
   "records": [
     {
-      "client": "sample-client",
-      "scope": "sample-scope",
-      "deadline": "sample-deadline",
-      "owner": "sample-owner",
-      "utilisation": 10,
-      "margin": 10,
-      "overdue_tasks": 10,
-      "notes": "client project review 3 items, watch scope creep"
+      "client": "acme-retail",
+      "scope": "Shopify order-to-delivery automation with WhatsApp updates",
+      "deadline": "2027-01-20",
+      "owner": "delivery-lead",
+      "utilisation": 0.82,
+      "margin": 0.34,
+      "overdue_tasks": 1,
+      "notes": "milestone 2 of 4, invoice Rs 450,000 sent"
     },
     {
-      "client": "sample-2",
-      "scope": "sample-scope",
-      "deadline": "sample-deadline",
-      "owner": "sample-owner",
-      "utilisation": 10,
-      "margin": 10,
-      "overdue_tasks": 10,
-      "notes": "client project review 3 items, watch scope creep"
+      "client": "beta-logistics",
+      "scope": "app",
+      "deadline": "soon",
+      "owner": "",
+      "utilisation": 0.99,
+      "margin": -0.12,
+      "overdue_tasks": 11,
+      "notes": "scope creep weekly, key-person dependency on one developer"
+    },
+    {
+      "client": "gamma-clinic",
+      "scope": "Appointment reminders and recall workflow for two branches",
+      "deadline": "2027-02-01",
+      "owner": "project-manager",
+      "utilisation": 0.74,
+      "margin": 0.08,
+      "overdue_tasks": 4,
+      "notes": "margin thin after extra revision round"
     }
   ],
   "compare_records": [
     {
-      "client": "sample-client",
-      "scope": "sample-scope",
-      "deadline": "sample-deadline",
-      "owner": "sample-owner",
-      "utilisation": 10,
-      "margin": 10,
-      "overdue_tasks": 10,
-      "notes": "client project review 3 items, watch scope creep"
+      "client": "acme-retail",
+      "scope": "Shopify order-to-delivery automation with WhatsApp updates",
+      "deadline": "2027-01-20",
+      "owner": "delivery-lead",
+      "utilisation": 0.8,
+      "margin": 0.36,
+      "overdue_tasks": 0
+    },
+    {
+      "client": "delta-foods",
+      "scope": "Menu and ordering website with payment links",
+      "deadline": "2027-01-30",
+      "owner": "delivery-lead",
+      "utilisation": 0.65,
+      "margin": 0.28,
+      "overdue_tasks": 2
     }
   ]
 }

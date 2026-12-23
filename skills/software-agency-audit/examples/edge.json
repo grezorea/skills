@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "client": "edge-client",
+      "scope": "",
+      "deadline": "next month",
+      "owner": null,
+      "utilisation": "busy",
+      "margin": "ok",
+      "overdue_tasks": -1,
+      "notes": "vague export"
+    },
+    {
+      "scope": "x",
+      "deadline": "2027-13-40",
+      "owner": "pm",
+      "utilisation": 0.3,
+      "margin": 0.05,
+      "overdue_tasks": 9
+    },
+    "not-an-object",
+    {
+      "client": "acme-retail",
+      "scope": "Shopify order-to-delivery automation with WhatsApp updates",
+      "deadline": "2027-01-20",
+      "owner": "delivery-lead",
+      "utilisation": 0.82,
+      "margin": 0.34,
+      "overdue_tasks": 1
+    },
+    {
+      "client": "acme-retail",
+      "scope": "Shopify order-to-delivery automation with WhatsApp updates",
+      "deadline": "2027-01-20",
+      "owner": "delivery-lead",
+      "utilisation": 0.82,
+      "margin": 0.34,
+      "overdue_tasks": 1
+    }
+  ],
+  "compare_records": []
+}

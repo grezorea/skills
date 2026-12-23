@@ -1,0 +1,33 @@
+{
+  "skill": "software-agency-summariser",
+  "domain": "software agency",
+  "algorithm": "summarise",
+  "thresholds": {
+    "margin_watch": 0.1,
+    "utilisation_floor": 0.5,
+    "utilisation_ceiling": 0.95,
+    "overdue_watch": 3,
+    "overdue_breach": 8,
+    "scope_min_chars": 20
+  },
+  "weights": {
+    "completeness": 35,
+    "metrics": 45,
+    "risk": 20
+  },
+  "required": [
+    "client",
+    "scope",
+    "deadline",
+    "owner"
+  ],
+  "metrics": [
+    "utilisation",
+    "margin",
+    "overdue_tasks"
+  ],
+  "risks": [
+    "scope creep",
+    "key-person dependency"
+  ]
+}
